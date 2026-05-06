@@ -1,0 +1,11 @@
+target/
+.idea/
+*.iml
+.mvn/
+!.mvn/wrapper/
+mvnw
+mvnw.cmd
+*.class
+*.jar
+*.war
+application-local.properties
